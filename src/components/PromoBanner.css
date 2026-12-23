@@ -1,0 +1,19 @@
+.promo {
+  background: #111;
+  color: #fff;
+  text-align: center;
+  padding: 9px 40px;
+  font-size: 13px;
+  position: relative;
+}
+
+.promo-close {
+  position: absolute;
+  right: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 18px;
+}
